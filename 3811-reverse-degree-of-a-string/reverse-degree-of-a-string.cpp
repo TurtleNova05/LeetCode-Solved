@@ -2,9 +2,8 @@ class Solution {
 public:
     int reverseDegree(string s) {
         int sum = 0;
-        int curr;
-        for(int i =0;i<s.size();i++){
-            sum += (i+1)*('z'-s[i]+1);
+        for(int i =0;i<s.length();i++){
+            sum += ('z'-s[i]+1)*(i+1);
         }
         return sum;
     }
